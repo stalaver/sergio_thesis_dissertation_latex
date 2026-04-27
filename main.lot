@@ -1,0 +1,24 @@
+\contentsline {table}{\numberline {1}{\ignorespaces Research Question to System Component and Evaluation Mapping}}{9}{table.1}%
+\contentsline {table}{\numberline {2}{\ignorespaces Symbolization Abstraction Levels}}{28}{table.2}%
+\contentsline {table}{\numberline {3}{\ignorespaces Symbol Encoding Dimensions}}{30}{table.3}%
+\contentsline {table}{\numberline {4}{\ignorespaces Medium-Task Trace Corpus}}{51}{table.4}%
+\contentsline {table}{\numberline {5}{\ignorespaces Exclude Errors, Balanced: F1 at Each Prefix Length}}{53}{table.5}%
+\contentsline {table}{\numberline {6}{\ignorespaces Variant C Balanced: Failure vs.\ Success Only}}{54}{table.6}%
+\contentsline {table}{\numberline {7}{\ignorespaces Exclude Errors, Imbalanced}}{55}{table.7}%
+\contentsline {table}{\numberline {8}{\ignorespaces Pattern Coverage by Prefix Length}}{57}{table.8}%
+\contentsline {table}{\numberline {9}{\ignorespaces Failure Pattern Taxonomy}}{57}{table.9}%
+\contentsline {table}{\numberline {10}{\ignorespaces Per-Trace Prediction Comparison}}{60}{table.10}%
+\contentsline {table}{\numberline {11}{\ignorespaces Online Detection Operating Points (Exclude Errors, $K=5$)}}{61}{table.11}%
+\contentsline {table}{\numberline {12}{\ignorespaces Online Detection Operating Points (Variant C, $K=5$)}}{62}{table.12}%
+\contentsline {table}{\numberline {13}{\ignorespaces Savings by Prefix Length at High Precision (Variant C)}}{63}{table.13}%
+\contentsline {table}{\numberline {14}{\ignorespaces Fixed (0.5) vs.\ Tuned Thresholds: F1@10}}{66}{table.14}%
+\contentsline {table}{\numberline {15}{\ignorespaces Per-Model BIDE Coverage Performance (Exclude Errors)}}{67}{table.15}%
+\contentsline {table}{\numberline {16}{\ignorespaces Per-Model Corpus Statistics (Exclude Errors)}}{67}{table.16}%
+\contentsline {table}{\numberline {17}{\ignorespaces Abstraction Level Comparison: BIDE Coverage F1 and AUC-PR}}{68}{table.17}%
+\contentsline {table}{\numberline {18}{\ignorespaces WebArena Shopping Trace Corpus by Model}}{69}{table.18}%
+\contentsline {table}{\numberline {19}{\ignorespaces Cross-Benchmark Coverage Scores by Model and Outcome ($K=10$)}}{71}{table.19}%
+\contentsline {table}{\numberline {20}{\ignorespaces Top-5 Most Matched Patterns per Model on WebArena}}{72}{table.20}%
+\contentsline {table}{\numberline {21}{\ignorespaces Symbol Outcome Distribution by Benchmark and Model}}{74}{table.21}%
+\contentsline {table}{\numberline {22}{Primary failure signature library (32 patterns, 5\% support).}}{104}{table.22}%
+\contentsline {table}{\numberline {23}{Cross-benchmark failure signature library (47 patterns, 3\% support).}}{105}{table.23}%
+\contentsline {table}{\numberline {24}{\ignorespaces BrowserGym Actions Used by the Agent}}{106}{table.24}%

@@ -1,0 +1,124 @@
+Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik R. Narasimhan, Yuan Cao: ReAct: Synergizing Reasoning and Acting in Language Models. ICLR 2023
+
+Shuyan Zhou, Frank F. Xu, Hao Zhu, Xuhui Zhou, Robert Lo, Abishek Sridhar, Xianyi Cheng, Tianyue Ou, Yonatan Bisk, Daniel Fried, Uri Alon, Graham Neubig: WebArena: A Realistic Web Environment for Building Autonomous Agents. ICLR 2024
+
+Yuan-An Xiao, Pengfei Gao, Chao Peng, Yingfei Xiong: Improving the Efficiency of LLM Agent Systems through Trajectory Reduction. CoRR abs/2509.23586 (2025)
+[1]Y.-A. Xiao, P. Gao, C. Peng, and Y. Xiong, “Reducing Cost of LLM Agents with Trajectory Reduction,” arXiv.org, 2025, doi: https://doi.org/10.1145/3797084.
+
+Evan Zheran Liu, Kelvin Guu, Panupong Pasupat, Tianlin Shi, Percy Liang: Reinforcement Learning on Web Interfaces using Workflow-Guided Exploration. ICLR (Poster) 2018
+Liu, E. Z., Guu, K., Pasupat, P., Shi, T. & Liang, P. (2018). Reinforcement Learning on Web Interfaces Using Workflow-Guided
+  Exploration. arXiv (Cornell University). 
+
+H. K. Lim, Y. Kim and M. -K. Kim, "Failure Prediction Using Sequential Pattern Mining in the Wire Bonding Process," in IEEE Transactions on Semiconductor Manufacturing, vol. 30, no. 3, pp. 285-292, Aug. 2017, doi: 10.1109/TSM.2017.2721820.
+keywords: {Wires;Predictive models;Packaging;Circuit faults;Semiconductor device modeling;Bonding;Event sequences;wire bonding;sequential pattern mining;LASSO;bagging;case-control sampling},
+
+Lo, David & Cheng, Hong & Han, Jiawei & Khoo, Siau-cheng & Sun, Chengnian. (2009). Classification of Software Behaviors for Failure Detection: A Discriminative Pattern Mining Approach. 557-566. 10.1145/1557019.1557083. 
+David Lo, Hong Cheng, Jiawei Han, Siau-Cheng Khoo, Chengnian Sun: Classification of software behaviors for failure detection: a discriminative pattern mining approach. KDD 2009: 557-566
+David Lo, Hong Cheng, Jiawei Han, Siau-Cheng Khoo, and Chengnian Sun. 2009. Classification of software behaviors for failure detection: a discriminative pattern mining approach. In Proceedings of the 15th ACM SIGKDD international conference on Knowledge discovery and data mining (KDD '09). Association for Computing Machinery, New York, NY, USA, 557–566. https://doi.org/10.1145/1557019.1557083
+
+Min Du, Feifei Li, Guineng Zheng, Vivek Srikumar: DeepLog: Anomaly Detection and Diagnosis from System Logs through Deep Learning. CCS 2017: 1285-1298‌
+
+Jianyong Wang, Jiawei Han, Chun Li: Frequent Closed Sequence Mining without Candidate Maintenance. IEEE Trans. Knowl. Data Eng. 19(8): 1042-1056 (2007)
+
+Xiao Liu, Hao Yu, Hanchen Zhang, Yifan Xu, Xuanyu Lei, Hanyu Lai, Yu Gu, Hangliang Ding, Kaiwen Men, Kejuan Yang, Shudan Zhang, Xiang Deng, Aohan Zeng, Zhengxiao Du, Chenhui Zhang, Sheng Shen, Tianjun Zhang, Yu Su, Huan Sun, Minlie Huang, Yuxiao Dong, Jie Tang: AgentBench: Evaluating LLMs as Agents. ICLR 2024
+
+Thibault Le Sellier de Chezelles, Maxime Gasse, Alexandre Lacoste, Massimo Caccia, Alexandre Drouin, Léo Boisvert, Megh Thakkar, Tom Marty, Rim Assouel, Sahar Omidi Shayegan, Lawrence Keunho Jang, Xing Han Lù, Ori Yoran, Dehan Kong, Frank F. Xu, Siva Reddy, Graham Neubig, Quentin Cappart, Russ Salakhutdinov, Nicolas Chapados: The BrowserGym Ecosystem for Web Agent Research. Trans. Mach. Learn. Res. 2025 (2025)
+
+Xiang Deng, Yu Gu, Boyuan Zheng, Shijie Chen, Samual Stevens, Boshi Wang, Huan Sun, Yu Su: Mind2Web: Towards a Generalist Agent for the Web. NeurIPS 2023
+
+Rakesh Agrawal and Ramakrishnan Srikant. 1995. Mining Sequential Patterns. In Proceedings of the Eleventh International Conference on Data Engineering (ICDE '95). IEEE Computer Society, USA, 3–14.
+
+Jian Pei, Jiawei Han, Behzad Mortazavi-Asl, Jianyong Wang, Helen Pinto, Qiming Chen, Umeshwar Dayal, Meichun Hsu: Mining Sequential Patterns by Pattern-Growth: The PrefixSpan Approach. IEEE Trans. Knowl. Data Eng. 16(11): 1424-1440 (2004)
+
+Mohammed Javeed Zaki: SPADE: An Efficient Algorithm for Mining Frequent Sequences. Mach. Learn. 42(1/2): 31-60 (2001)
+
+Wensheng Gan, Jerry Chun-Wei Lin, Philippe Fournier-Viger, Han-Chieh Chao, Philip S. Yu: A Survey of Parallel Sequential Pattern Mining. ACM Trans. Knowl. Discov. Data 13(3): 25:1-25:34 (2019)
+
+Jerry Chun-Wei Lin, Youcef Djenouri, Gautam Srivastava, Unil Yun, Philippe Fournier-Viger: A predictive GA-based model for closed high-utility itemset mining. Appl. Soft Comput. 108: 107422 (2021)
+
+Shi M, Gong Y, Xu T, Zhao L. Mining actionable combined high utility incremental and associated sequential patterns. PLoS One. 2023 Mar 29;18(3):e0283365. doi: 10.1371/journal.pone.0283365. PMID: 36989254; PMCID: PMC10058157.
+Shi M, Gong Y, Xu T, Zhao L (2023) Mining actionable combined high utility incremental and associated sequential patterns. PLoS ONE 18(3): e0283365. https://doi.org/10.1371/journal.pone.0283365
+
+Chin-Chia Michael Yeh, Yan Zhu, Liudmila Ulanova, Nurjahan Begum, Yifei Ding, Hoang Anh Dau, Diego Furtado Silva, Abdullah Mueen, Eamonn J. Keogh: Matrix Profile I: All Pairs Similarity Joins for Time Series: A Unifying View That Includes Motifs, Discords and Shapelets. ICDM 2016: 1317-1322
+
+Jianyong Wang, Jiawei Han: BIDE: Efficient Mining of Frequent Closed Sequences. ICDE 2004: 79-90
+
+Fabio Fumarola, Pasqua Fabiana Lanotte, Michelangelo Ceci, Donato Malerba: CloFAST: closed sequential pattern mining using sparse and vertical id-lists. Knowl. Inf. Syst. 48(2): 429-463 (2016)
+
+Jingsong Zhang, Yinglin Wang, Dingyu Yang: CCSpan: Mining closed contiguous sequential patterns. Knowl. Based Syst. 89: 1-13 (2015)
+
+Yacine Abboud, Armelle Brun, Anne Boyer: C3Ro: An efficient mining algorithm of extended-closed contiguous robust sequential patterns in noisy data. Expert Syst. Appl. 131: 172-189 (2019)
+
+Philippe Fournier-Viger, Antonio Gomariz, Ted Gueniche, Azadeh Soltani, Cheng-Wei Wu, Vincent S. Tseng: SPMF: a Java open-source pattern mining library. J. Mach. Learn. Res. 15(1): 3389-3393 (2014)
+
+Keyuan Qiu, Yingjie Zhang, Yiqiang Feng, Feng Chen: LogAnomEX: An Unsupervised Log Anomaly Detection Method Based on Electra-DP and Gated Bilinear Neural Networks. J. Netw. Syst. Manag. 33(2): 33 (2025)
+Weibin Meng, Ying Liu, Yichen Zhu, Shenglin Zhang, Dan Pei, Yuqing Liu, Yihao Chen, Ruizhi Zhang, Shimin Tao, Pei Sun, Rong Zhou: LogAnomaly: Unsupervised Detection of Sequential and Quantitative Anomalies in Unstructured Logs. IJCAI 2019: 4739-4745
+
+Wei Xu, Ling Huang, Armando Fox, David A. Patterson, Michael I. Jordan: Online System Problem Detection by Mining Patterns of Console Logs. ICDM 2009: 588-597
+
+Yudong Yin, Kun Wang, Linqiang Deng: AD-DCFP: anomaly detection based on the distance of closed frequent patterns. Int. Arab J. Inf. Technol. 22(2): 278-390 (2025)
+
+Cheng Zhou, Boris Cule, Bart Goethals: A pattern based predictor for event streams. Expert Syst. Appl. 42(23): 9294-9306 (2015)
+
+Wil M. P. van der Aalst, Ton Weijters, Laura Maruster: Workflow Mining: Discovering Process Models from Event Logs. IEEE Trans. Knowl. Data Eng. 16(9): 1128-1142 (2004)
+
+Rina Dechter, Itay Meiri, Judea Pearl: Temporal Constraint Networks. Artif. Intell. 49(1-3): 61-95 (1991)
+
+Richard S. Sutton, Doina Precup, Satinder Singh: Between MDPs and Semi-MDPs: A Framework for Temporal Abstraction in Reinforcement Learning. Artif. Intell. 112(1-2): 181-211 (1999)
+
+Minseok Song, Christian W. Günther, Wil M. P. van der Aalst: Trace Clustering in Process Mining. Business Process Management Workshops 2008: 109-120
+
+R. P. Jagadeesh Chandra Bose, Wil M. P. van der Aalst: Context Aware Trace Clustering: Towards Improving Process Mining Results. SDM 2009: 401-412
+
+Niek Tax, Natalia Sidorova, Reinder Haakma, Wil M. P. van der Aalst: Mining local process models. J. Innov. Digit. Ecosyst. 3(2): 183-196 (2016)
+
+Niek Tax, Ilya Verenich, Marcello La Rosa, Marlon Dumas: Predictive Business Process Monitoring with LSTM Neural Networks. CAiSE 2017: 477-492
+
+Alessandro Berti, Sebastiaan J. van Zelst, Daniel Schuster: PM4Py: A process mining library for Python. Softw. Impacts 17: 100556 (2023)
+
+Zhiheng Xi, Wenxiang Chen, Xin Guo, Wei He, Yiwen Ding, Boyang Hong, Ming Zhang, Junzhe Wang, Senjie Jin, Enyu Zhou, Rui Zheng, Xiaoran Fan, Xiao Wang, Limao Xiong, Yuhao Zhou, Weiran Wang, Changhao Jiang, Yicheng Zou, Xiangyang Liu, Zhangyue Yin, Shihan Dou, Rongxiang Weng, Wenjuan Qin, Yongyan Zheng, Xipeng Qiu, Xuanjing Huang, Qi Zhang, Tao Gui: The rise and potential of large language model based agents: a survey. Sci. China Inf. Sci. 68(2) (2025)
+
+Lei Wang, Chen Ma, Xueyang Feng, Zeyu Zhang, Hao Yang, Jingsen Zhang, Zhiyuan Chen, Jiakai Tang, Xu Chen, Yankai Lin, Wayne Xin Zhao, Zhewei Wei, Jirong Wen: A survey on large language model based autonomous agents. Frontiers Comput. Sci. 18(6): 186345 (2024)
+
+Xu Huang, Weiwen Liu, Xiaolong Chen, Xingmei Wang, Hao Wang, Defu Lian, Yasheng Wang, Ruiming Tang, Enhong Chen: Understanding the planning of LLM agents: A survey. CoRR abs/2402.02716 (2024)
+
+Mudit Verma, Siddhant Bhambri, Subbarao Kambhampati: On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models. CoRR abs/2405.13966 (2024)
+
+Shunyu Yao, Dian Yu, Jeffrey Zhao, Izhak Shafran, Tom Griffiths, Yuan Cao, Karthik Narasimhan: Tree of Thoughts: Deliberate Problem Solving with Large Language Models. NeurIPS 2023
+
+Lei Wang, Wanyu Xu, Yihuai Lan, Zhiqiang Hu, Yunshi Lan, Roy Ka-Wei Lee, Ee-Peng Lim: Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models. ACL (1) 2023: 2609-2634
+
+Adam Fourney, Gagan Bansal, Hussein Mozannar, Cheng Tan, Eduardo Salinas, Erkang Zhu, Friederike Niedtner, Grace Proebsting, Griffin Bassman, Jack Gerrits, Jacob Alber, Peter Chang, Ricky Loynd, Robert West, Victor Dibia, Ahmed Awadallah, Ece Kamar, Rafah Hosn, Saleema Amershi: Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks. CoRR abs/2411.04468 (2024)
+
+Zhipeng Hou, Junyi Tang, Yipeng Wang: HALO: Hierarchical Autonomous Logic-Oriented Orchestration for Multi-Agent LLM Systems. CoRR abs/2505.13516 (2025)
+
+Jiaying Lu, Bo Pan, Jieyi Chen, Yingchaojie Feng, Jingyuan Hu, Yuchen Peng, Wei Chen: AgentLens: Visual Analysis for Agent Behaviors in LLM-Based Autonomous Systems. IEEE Trans. Vis. Comput. Graph. 31(8): 4182-4197 (2025)
+
+Jiahao Liu, Bonan Ruan, Xianglin Yang, Zhiwei Lin, Yan Liu, Yang Wang, Tao Wei, Zhenkai Liang: TraceAegis: Securing LLM-Based Agents via Hierarchical and Behavioral Anomaly Detection. CoRR abs/2510.11203 (2025)
+
+Andrei Tour, Artem Polyvyanyy, Anna A. Kalenkova: Agent System Mining: Vision, Benefits, and Challenges. IEEE Access 9: 99480-99494 (2021)
+
+Grimm V, Revilla E, Berger U, Jeltsch F, Mooij WM, Railsback SF, Thulke HH, Weiner J, Wiegand T, DeAngelis DL. Pattern-oriented modeling of agent-based complex systems: lessons from ecology. Science. 2005 Nov 11;310(5750):987-91. doi: 10.1126/science.1116681. PMID: 16284171.
+Grimm, Volker & Revilla, Eloy & Berger, Uta & Jeltsch, Florian & Mooij, Wolf & Railsback, Steven & Thulke, Hans-Hermann & Weiner, Jacob & Wiegand, Thorsten & Deangelis, Donald. (2005). Pattern-Oriented Modeling of Agent-Based Complex Systems: Lessons from Ecology. Science (New York, N.Y.). 310. 987-91. 10.1126/science.1116681. 
+
+Rory P. Bunker, Keisuke Fujii, Hiroyuki Hanada, Ichiro Takeuchi: Supervised sequential pattern mining of event sequences in sport to identify important patterns of play: an application to rugby union. CoRR abs/2010.15377 (2020)
+
+Henrique Castro Neto, Rita Maria da Silva Julia: ACE-RL-Checkers: decision-making adaptability through integration of automatic case elicitation, reinforcement learning, and sequential pattern mining. Knowl. Inf. Syst. 57(3): 603-634 (2018)
+
+Gengsen Huang, Wensheng Gan, Philip S. Yu: TaSPM: Targeted Sequential Pattern Mining. ACM Trans. Knowl. Discov. Data 18(5): 114:1-114:18 (2024)
+
+Yaoqi Guo, Ying Xiao, Jie M. Zhang, Mark Harman, Yiling Lou, Yang Liu, Zhenpeng Chen: EET: Experience-Driven Early Termination for Cost-Efficient Software Engineering Agents. CoRR abs/2601.05777 (2026)
+
+Jay Ayres, Jason Flannick, Johannes Gehrke, Tomi Yiu: Sequential PAttern mining using a bitmap representation. KDD 2002: 429-435
+
+Xifeng Yan, Jiawei Han, Ramin Afshar: CloSpan: Mining Closed Sequential Patterns in Large Datasets. SDM 2003: 166-177
+
+Fabian Pedregosa, Gaël Varoquaux, Alexandre Gramfort, Vincent Michel, Bertrand Thirion, Olivier Grisel, Mathieu Blondel, Peter Prettenhofer, Ron Weiss, Vincent Dubourg, Jake VanderPlas, Alexandre Passos, David Cournapeau, Matthieu Brucher, Matthieu Perrot, Edouard Duchesnay: Scikit-learn: Machine Learning in Python. J. Mach. Learn. Res. 12: 2825-2830 (2011)
+
+Adam Paszke, Sam Gross, Francisco Massa, Adam Lerer, James Bradbury, Gregory Chanan, Trevor Killeen, Zeming Lin, Natalia Gimelshein, Luca Antiga, Alban Desmaison, Andreas Köpf, Edward Z. Yang, Zachary DeVito, Martin Raison, Alykhan Tejani, Sasank Chilamkurthy, Benoit Steiner, Lu Fang, Junjie Bai, Soumith Chintala: PyTorch: An Imperative Style, High-Performance Deep Learning Library. NeurIPS 2019: 8024-8035
+
+Guillaume Lemaitre, Fernando Nogueira, Christos K. Aridas: Imbalanced-learn: A Python Toolbox to Tackle the Curse of Imbalanced Datasets in Machine Learning. J. Mach. Learn. Res. 18: 17:1-17:5 (2017)
+
+Alex Graves, Jürgen Schmidhuber: Framewise phoneme classification with bidirectional LSTM and other neural network architectures. Neural Networks 18(5-6): 602-610 (2005)
+
+Nitesh V. Chawla, Kevin W. Bowyer, Lawrence O. Hall, W. Philip Kegelmeyer: SMOTE: Synthetic Minority Over-sampling Technique. J. Artif. Intell. Res. 16: 321-357 (2002)

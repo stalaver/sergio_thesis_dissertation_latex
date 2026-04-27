@@ -1,0 +1,114 @@
+\contentsline {section}{\normalfont \relax \fontsize {12bp}{14.4bp}\selectfont List of Tables}{ix}{section*.3}%
+\contentsline {section}{\normalfont \relax \fontsize {12bp}{14.4bp}\selectfont List of Figures}{xi}{section*.4}%
+\contentsline {section}{List of Abbreviations}{xii}{section*.5}%
+ 
+\contentsline {section}{\numberline {1}Introduction}{1}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Web Navigation Agents and Their Failure Modes}{1}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Motivation for Early Failure Detection}{2}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Proposed Approach}{5}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}Research Questions}{8}{subsection.1.4}%
+\contentsline {subsection}{\numberline {1.5}Contributions}{9}{subsection.1.5}%
+\contentsline {subsection}{\numberline {1.6}Thesis Statement}{11}{subsection.1.6}%
+\contentsline {section}{\numberline {2}Related Work}{12}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Web Agent Benchmarks and Environments}{12}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Sequential Pattern Mining Foundations}{13}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Closed Sequential Pattern Mining}{14}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Log Analytics and Anomaly Detection}{15}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Pattern-Based Failure Detection}{16}{subsection.2.5}%
+\contentsline {subsection}{\numberline {2.6}Process Mining and Workflow Discovery}{17}{subsection.2.6}%
+\contentsline {subsection}{\numberline {2.7}LLM-Based Agent Architectures}{18}{subsection.2.7}%
+\contentsline {subsection}{\numberline {2.8}Agent Trace Analysis}{19}{subsection.2.8}%
+\contentsline {subsection}{\numberline {2.9}Targeted Sequential Pattern Mining}{19}{subsection.2.9}%
+\contentsline {subsection}{\numberline {2.10}Research Gaps and Positioning}{20}{subsection.2.10}%
+\contentsline {section}{\numberline {3}Method}{22}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Overview}{22}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}System Architecture}{22}{subsection.3.2}%
+\contentsline {subsubsection}{\numberline {3.2.1}Offline Training Phase}{22}{subsubsection.3.2.1}%
+\contentsline {subsubsection}{\numberline {3.2.2}Online Detection Phase}{23}{subsubsection.3.2.2}%
+\contentsline {subsubsection}{\numberline {3.2.3}Advantages of the Two-Phase Pipeline}{25}{subsubsection.3.2.3}%
+\contentsline {subsection}{\numberline {3.3}Trace Symbolization}{27}{subsection.3.3}%
+\contentsline {subsubsection}{\numberline {3.3.1}Multi-Level Symbol Abstraction}{27}{subsubsection.3.3.1}%
+\contentsline {subsubsection}{\numberline {3.3.2}Symbol Encoding Dimensions}{28}{subsubsection.3.3.2}%
+\contentsline {subsubsection}{\numberline {3.3.3}A Single-Step Transformation}{30}{subsubsection.3.3.3}%
+\contentsline {subsubsection}{\numberline {3.3.4}A Running Example: The \textit {click-checkboxes} Task}{30}{subsubsection.3.3.4}%
+\contentsline {subsection}{\numberline {3.4}$K$-Prefix Extraction}{33}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Closed Sequential Pattern Mining}{33}{subsection.3.5}%
+\contentsline {subsubsection}{\numberline {3.5.1}Algorithm Selection}{33}{subsubsection.3.5.1}%
+\contentsline {subsubsection}{\numberline {3.5.2}Mining Configuration}{34}{subsubsection.3.5.2}%
+\contentsline {subsection}{\numberline {3.6}Coverage-Based Pattern Ranking}{35}{subsection.3.6}%
+\contentsline {subsubsection}{\numberline {3.6.1}Precision Scoring}{35}{subsubsection.3.6.1}%
+\contentsline {subsubsection}{\numberline {3.6.2}Scoring Design for Multi-Site Deployments}{35}{subsubsection.3.6.2}%
+\contentsline {subsection}{\numberline {3.7}Failure Signature Library}{36}{subsection.3.7}%
+\contentsline {subsection}{\numberline {3.8}Failure Taxonomy and Repair Recommendations}{36}{subsection.3.8}%
+\contentsline {section}{\numberline {4}Experimental Setup}{38}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Infrastructure}{38}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Benchmarks}{39}{subsection.4.2}%
+\contentsline {subsubsection}{\numberline {4.2.1}MiniWoB++ (Primary Evaluation)}{39}{subsubsection.4.2.1}%
+\contentsline {subsubsection}{\numberline {4.2.2}WebArena (Cross-Benchmark Analysis)}{39}{subsubsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.3}Language Models}{40}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Agent Architecture}{41}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}Trace Collection}{41}{subsection.4.5}%
+\contentsline {subsection}{\numberline {4.6}Symbolization Configuration}{42}{subsection.4.6}%
+\contentsline {subsection}{\numberline {4.7}Pattern Mining Configuration}{43}{subsection.4.7}%
+\contentsline {subsection}{\numberline {4.8}Baseline Methods}{44}{subsection.4.8}%
+\contentsline {subsection}{\numberline {4.9}Evaluation Protocol}{47}{subsection.4.9}%
+\contentsline {subsection}{\numberline {4.10}Metrics}{48}{subsection.4.10}%
+\contentsline {section}{\numberline {5}Experimental Results}{49}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Trace Corpus}{49}{subsection.5.1}%
+\contentsline {subsubsection}{\numberline {5.1.1}Task Selection and Collection}{50}{subsubsection.5.1.1}%
+\contentsline {subsubsection}{\numberline {5.1.2}Corpus Composition}{50}{subsubsection.5.1.2}%
+\contentsline {subsubsection}{\numberline {5.1.3}Outcome Categories and Filtering}{50}{subsubsection.5.1.3}%
+\contentsline {subsection}{\numberline {5.2}Experimental Setup}{52}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Main Results: Exclude Errors, Balanced}{53}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Variant C: Failure vs. Success Detection}{54}{subsection.5.4}%
+\contentsline {subsection}{\numberline {5.5}Exclude Errors, Imbalanced}{55}{subsection.5.5}%
+\contentsline {subsection}{\numberline {5.6}Interpretability Analysis}{56}{subsection.5.6}%
+\contentsline {subsubsection}{\numberline {5.6.1}Pattern Library Characteristics}{56}{subsubsection.5.6.1}%
+\contentsline {subsubsection}{\numberline {5.6.2}Pattern Coverage}{57}{subsubsection.5.6.2}%
+\contentsline {subsubsection}{\numberline {5.6.3}Failure Taxonomy}{57}{subsubsection.5.6.3}%
+\contentsline {subsubsection}{\numberline {5.6.4}Repair Recommendations}{59}{subsubsection.5.6.4}%
+\contentsline {subsubsection}{\numberline {5.6.5}Per-Trace Prediction Comparison with N-gram}{60}{subsubsection.5.6.5}%
+\contentsline {subsection}{\numberline {5.7}Computational Savings Analysis}{61}{subsection.5.7}%
+\contentsline {subsubsection}{\numberline {5.7.1}Exclude-Errors Configuration}{61}{subsubsection.5.7.1}%
+\contentsline {subsubsection}{\numberline {5.7.2}Variant C Configuration (Natural Failures Only)}{62}{subsubsection.5.7.2}%
+\contentsline {subsubsection}{\numberline {5.7.3}Savings Across Prefix Lengths}{63}{subsubsection.5.7.3}%
+\contentsline {subsubsection}{\numberline {5.7.4}Recall Interpretation}{63}{subsubsection.5.7.4}%
+\contentsline {subsubsection}{\numberline {5.7.5}Savings Summary and Context}{64}{subsubsection.5.7.5}%
+\contentsline {subsection}{\numberline {5.8}Fixed-Threshold Comparison}{66}{subsection.5.8}%
+\contentsline {subsection}{\numberline {5.9}Per-Model Analysis}{67}{subsection.5.9}%
+\contentsline {subsection}{\numberline {5.10}Abstraction Level Ablation}{68}{subsection.5.10}%
+\contentsline {subsection}{\numberline {5.11}Cross-Benchmark Transfer Analysis}{69}{subsection.5.11}%
+\contentsline {subsubsection}{\numberline {5.11.1}WebArena Trace Corpus}{69}{subsubsection.5.11.1}%
+\contentsline {subsubsection}{\numberline {5.11.2}Experiment Design}{70}{subsubsection.5.11.2}%
+\contentsline {subsubsection}{\numberline {5.11.3}Transfer Results}{71}{subsubsection.5.11.3}%
+\contentsline {subsubsection}{\numberline {5.11.4}Pattern-Level Transfer Analysis}{72}{subsubsection.5.11.4}%
+\contentsline {subsubsection}{\numberline {5.11.5}Observation Distribution Asymmetry}{73}{subsubsection.5.11.5}%
+\contentsline {subsubsection}{\numberline {5.11.6}Transfer Summary}{75}{subsubsection.5.11.6}%
+\contentsline {subsection}{\numberline {5.12}Summary of Findings}{76}{subsection.5.12}%
+\contentsline {section}{\numberline {6}Discussion}{79}{section.6}%
+\contentsline {subsection}{\numberline {6.1}The Early Detection Trade-Off}{79}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}What the Pattern Library Captures}{81}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Per-Model Variance}{82}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}Cross-Benchmark Transfer}{83}{subsection.6.4}%
+\contentsline {subsection}{\numberline {6.5}Performance Against Target Criteria}{84}{subsection.6.5}%
+\contentsline {subsection}{\numberline {6.6}Limitations}{85}{subsection.6.6}%
+\contentsline {subsection}{\numberline {6.7}Broader Implications}{87}{subsection.6.7}%
+\contentsline {section}{\numberline {7}Future Work}{89}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Rich Observation Data}{89}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Benchmark-Native Pattern Mining}{89}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Hybrid Detection Systems}{90}{subsection.7.3}%
+\contentsline {subsection}{\numberline {7.4}Reasoning-Level Feature Mining}{90}{subsection.7.4}%
+\contentsline {subsection}{\numberline {7.5}Agent-XES Standard and Process Mining Integration}{91}{subsection.7.5}%
+\contentsline {subsection}{\numberline {7.6}Richer Symbolization for Complex Environments}{91}{subsection.7.6}%
+\contentsline {subsection}{\numberline {7.7}Closed-Loop Evaluation}{92}{subsection.7.7}%
+\contentsline {subsection}{\numberline {7.8}Adaptive Pattern Libraries}{92}{subsection.7.8}%
+\contentsline {section}{\numberline {8}Conclusions}{93}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Research Question Findings}{93}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Central Insight}{95}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}Scope and Limitations}{95}{subsection.8.3}%
+\contentsline {subsection}{\numberline {8.4}Broader Significance}{96}{subsection.8.4}%
+\contentsline {section}{Literature Cited}{97}{section*.8}%
+\contentsline {section}{Appendix\nobreakspace A\hskip 1em\relax Full Pattern Libraries}{103}{section*.9}%
+\contentsline {subsection}{A.1\hskip 1em\relax Primary Library (32 patterns, 5\% support)}{103}{section*.10}%
+\contentsline {subsection}{A.2\hskip 1em\relax Cross-Benchmark Library (47 patterns, 3\% support)}{104}{section*.11}%
+\contentsline {section}{Appendix\nobreakspace B\hskip 1em\relax BrowserGym Action Reference}{106}{section*.12}%

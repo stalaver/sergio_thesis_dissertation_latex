@@ -1,0 +1,223 @@
+% ===========================================================================
+% Custom appendix section macros
+%
+% IEEEtran's compsoc-journal \appendices mode redefines \section with its own
+% formatting, but its internal hyperref anchor placement interacts badly with
+% this template's \clearpage-wrapped \section, causing TOC links for appendices
+% to route to the top of the document.
+%
+% Rather than fight the class, \appsec and \appsubsec handle numbering,
+% heading rendering, and TOC entries manually, with \phantomsection emitted
+% exactly where the section begins on the page — so TOC clicks land correctly.
+%
+% Usage:
+%   \appsec{Title of Appendix}\label{app:mylabel}
+%   \appsubsec{Title of Subsection}\label{app:sub:mylabel}
+%
+% Each \appsec increments to the next letter (A, B, C...). Each \appsubsec
+% increments within the current appendix (A.1, A.2...).
+% ===========================================================================
+
+\makeatletter
+\newcounter{sjsuappsec}
+\newcounter{sjsuappsubsec}[sjsuappsec]
+\renewcommand{\thesjsuappsec}{\@Alph\c@sjsuappsec}
+\renewcommand{\thesjsuappsubsec}{\thesjsuappsec.\arabic{sjsuappsubsec}}
+
+\newcommand{\appsec}[1]{%
+  \clearpage
+  \refstepcounter{sjsuappsec}%
+  \phantomsection
+  \begin{center}
+    {\normalfont\normalsize\bfseries APPENDIX~\thesjsuappsec}\\[0.4em]
+    {\normalfont\normalsize\bfseries \MakeUppercase{#1}}
+  \end{center}
+  \vspace{0.5\baselineskip}
+  \addcontentsline{toc}{section}{Appendix~\thesjsuappsec\quad #1}%
+}
+
+\newcommand{\appsubsec}[1]{%
+  \par\vspace{\baselineskip}
+  \refstepcounter{sjsuappsubsec}%
+  \phantomsection
+  \noindent{\normalfont\normalsize\bfseries \thesjsuappsubsec\quad #1}\par
+  \vspace{0.3\baselineskip}
+  \addcontentsline{toc}{subsection}{\thesjsuappsubsec\quad #1}%
+}
+\makeatother
+
+\appsec{Full Pattern Libraries}\label{app:pattern_libraries}
+
+This appendix provides the complete listings of the two pattern libraries referenced in the main text. Section~\ref{app:primary_library} lists the 32 closed sequential patterns mined from the exclude-errors training set at 5\% minimum support and used as the failure signature library for the primary evaluation (Section~\ref{sec:setup:mining}). Section~\ref{app:transfer_library} lists the 47 closed sequential patterns mined from the full MiniWoB++ corpus at 3\% minimum support and used for the cross-benchmark transfer experiment (Section~\ref{sec:cross_benchmark_transfer_analysis}). For each pattern we report the symbol sequence, precision, coverage count, and assigned taxonomy category.
+
+\appsubsec{Primary Library (32 patterns, 5\% support)}\label{app:primary_library}
+
+\noindent\textbf{Symbol notation.} To keep the table readable the full symbol names are abbreviated as follows: \texttt{CLICK} denotes \texttt{CLICK\_BID\_SUCCESS}, \texttt{TYPE} denotes \texttt{TYPE\_BID\_SUCCESS}, \texttt{NAV} denotes \texttt{NAVIGATE\_NONE\_SUCCESS}, \texttt{STOP} denotes \texttt{STOP\_NONE\_SUCCESS}, and \texttt{UNK} denotes \texttt{UNKNOWN\_NONE\_SUCCESS}. The reasoning-keyword suffixes are abbreviated as \texttt{V} (for \texttt{\_\_R\_VERIFY}), \texttt{E} (for \texttt{\_\_R\_EXPLORE}), and \texttt{VE} (for the composite \texttt{\_\_R\_VERIFY\_R\_EXPLORE}); standalone \texttt{V} and \texttt{VE} therefore refer to \texttt{CLICK\_BID\_SUCCESS} annotated with the corresponding reasoning keyword. Consecutive repetitions of the same symbol are written with the \texttt{$\times$ N} shorthand, so that \texttt{CLICK $\times$ 3} denotes \texttt{CLICK $\rightarrow$ CLICK $\rightarrow$ CLICK}. Sequential transitions between distinct symbols are written with the arrow operator. Patterns are sorted first by taxonomy category (Recovery, Validation, Navigation, Context) and then by precision in descending order. Support is the number of traces in the training set that contain the pattern as a subsequence.
+
+{\footnotesize
+\begin{longtable}{@{}llrrl@{}}
+\caption{Primary failure signature library (32 patterns, 5\% support).}\label{tab:primary_library}\\
+\toprule
+ID & Pattern & Precision & Support & Category \\
+\midrule
+\endfirsthead
+
+\multicolumn{5}{@{}l}{\textit{(continued from previous page)}} \\
+\toprule
+ID & Pattern & Precision & Support & Category \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{5}{r@{}}{\textit{(continued on next page)}} \\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+P1 & \texttt{UNK $\rightarrow$ CLICK $\times$ 3} & 1.000 & 33 & Recovery \\
+P2 & \texttt{CLICK $\rightarrow$ UNK} & 0.971 & 34 & Recovery \\
+P3 & \texttt{CLICK $\rightarrow$ UNK $\rightarrow$ CLICK} & 0.970 & 32 & Recovery \\
+P4 & \texttt{UNK $\rightarrow$ CLICK $\times$ 2} & 0.944 & 34 & Recovery \\
+P5 & \texttt{UNK $\rightarrow$ TYPE $\times$ 3} & 0.887 & 47 & Recovery \\
+P6 & \texttt{UNK $\rightarrow$ V $\times$ 2} & 0.808 & 21 & Recovery \\
+P7 & \texttt{UNK} & 0.804 & 115 & Recovery \\
+P8 & \texttt{TYPE $\rightarrow$ UNK} & 0.768 & 43 & Recovery \\
+P9 & \texttt{UNK $\rightarrow$ TYPE} & 0.754 & 49 & Recovery \\
+P10 & \texttt{UNK $\rightarrow$ CLICK} & 0.661 & 41 & Recovery \\
+\midrule
+P11 & \texttt{V $\times$ 5} & 0.941 & 32 & Validation \\
+P12 & \texttt{V $\times$ 4} & 0.900 & 36 & Validation \\
+P13 & \texttt{V $\times$ 3} & 0.811 & 43 & Validation \\
+P14 & \texttt{UNK $\rightarrow$ V} & 0.786 & 22 & Validation \\
+P15 & \texttt{V $\times$ 2} & 0.769 & 50 & Validation \\
+P16 & \texttt{CLICK $\rightarrow$ V} & 0.759 & 22 & Validation \\
+P17 & \texttt{V} & 0.753 & 73 & Validation \\
+P18 & \texttt{V $\rightarrow$ CLICK $\times$ 2} & 0.700 & 21 & Validation \\
+P19 & \texttt{V $\rightarrow$ CLICK} & 0.667 & 28 & Validation \\
+P20 & \texttt{VE} & 0.613 & 19 & Validation \\
+\midrule
+P21 & \texttt{NAV} & 1.000 & 22 & Navigation \\
+P22 & \texttt{CLICK $\times$ 5} & 0.813 & 65 & Navigation \\
+P23 & \texttt{CLICK $\times$ 4} & 0.774 & 72 & Navigation \\
+P24 & \texttt{CLICK $\times$ 3} & 0.716 & 83 & Navigation \\
+P25 & \texttt{CLICK $\rightarrow$ TYPE} & 0.591 & 26 & Navigation \\
+P26 & \texttt{CLICK $\times$ 2} & 0.546 & 118 & Navigation \\
+\midrule
+P27 & \texttt{TYPE $\times$ 5} & 0.669 & 119 & Context \\
+P28 & \texttt{STOP} & 0.649 & 37 & Context \\
+P29 & \texttt{TYPE $\times$ 4} & 0.648 & 129 & Context \\
+P30 & \texttt{TYPE $\times$ 3} & 0.618 & 136 & Context \\
+P31 & \texttt{TYPE $\times$ 2} & 0.598 & 144 & Context \\
+P32 & \texttt{TYPE} & 0.515 & 155 & Context \\
+\end{longtable}
+}
+
+\appsubsec{Cross-Benchmark Library (47 patterns, 3\% support)}\label{app:transfer_library}
+
+The cross-benchmark library was mined from the full MiniWoB++ corpus (rather than the training split) at 3\% minimum support, yielding a larger pattern set. Symbol abbreviations and sort order follow the conventions described in Section~\ref{app:primary_library} above.
+
+{\footnotesize
+\begin{longtable}{@{}llrrl@{}}
+\caption{Cross-benchmark failure signature library (47 patterns, 3\% support).}\label{tab:transfer_library}\\
+\toprule
+ID & Pattern & Precision & Support & Category \\
+\midrule
+\endfirsthead
+
+\multicolumn{5}{@{}l}{\textit{(continued from previous page)}} \\
+\toprule
+ID & Pattern & Precision & Support & Category \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{5}{r@{}}{\textit{(continued on next page)}} \\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+T1 & \texttt{UNK $\rightarrow$ CLICK $\times$ 4} & 1.000 & 52 & Recovery \\
+T2 & \texttt{UNK $\rightarrow$ CLICK $\times$ 3} & 1.000 & 53 & Recovery \\
+T3 & \texttt{CLICK $\rightarrow$ UNK $\rightarrow$ CLICK $\times$ 2} & 0.980 & 49 & Recovery \\
+T4 & \texttt{CLICK $\rightarrow$ UNK $\rightarrow$ CLICK} & 0.962 & 52 & Recovery \\
+T5 & \texttt{UNK $\rightarrow$ CLICK $\times$ 2} & 0.947 & 57 & Recovery \\
+T6 & \texttt{TYPE $\rightarrow$ UNK $\rightarrow$ TYPE $\times$ 2} & 0.936 & 78 & Recovery \\
+T7 & \texttt{CLICK $\rightarrow$ UNK} & 0.929 & 56 & Recovery \\
+T8 & \texttt{UNK $\rightarrow$ TYPE $\times$ 4} & 0.902 & 92 & Recovery \\
+T9 & \texttt{TYPE $\rightarrow$ UNK $\rightarrow$ TYPE} & 0.893 & 84 & Recovery \\
+T10 & \texttt{UNK $\rightarrow$ TYPE $\times$ 3} & 0.885 & 96 & Recovery \\
+T11 & \texttt{UNK $\rightarrow$ TYPE $\times$ 2} & 0.850 & 100 & Recovery \\
+T12 & \texttt{TYPE $\rightarrow$ UNK} & 0.846 & 91 & Recovery \\
+T13 & \texttt{UNK} & 0.833 & 239 & Recovery \\
+T14 & \texttt{UNK $\rightarrow$ V $\times$ 2} & 0.800 & 40 & Recovery \\
+T15 & \texttt{UNK $\rightarrow$ TYPE} & 0.796 & 113 & Recovery \\
+T16 & \texttt{UNK $\rightarrow$ CLICK} & 0.722 & 97 & Recovery \\
+\midrule
+T17 & \texttt{V $\times$ 5} & 0.918 & 61 & Validation \\
+T18 & \texttt{V $\times$ 4} & 0.871 & 70 & Validation \\
+T19 & \texttt{V $\times$ 3} & 0.812 & 85 & Validation \\
+T20 & \texttt{UNK $\rightarrow$ V} & 0.800 & 45 & Validation \\
+T21 & \texttt{V $\times$ 2} & 0.796 & 103 & Validation \\
+T22 & \texttt{V} & 0.742 & 163 & Validation \\
+T23 & \texttt{CLICK $\times$ 2 $\rightarrow$ V} & 0.738 & 42 & Validation \\
+T24 & \texttt{CLICK $\rightarrow$ V} & 0.722 & 54 & Validation \\
+T25 & \texttt{VE} & 0.695 & 59 & Validation \\
+T26 & \texttt{CLICK $\rightarrow$ V $\rightarrow$ CLICK} & 0.692 & 39 & Validation \\
+T27 & \texttt{V $\rightarrow$ CLICK $\times$ 2} & 0.667 & 48 & Validation \\
+T28 & \texttt{V $\rightarrow$ CLICK} & 0.642 & 67 & Validation \\
+T29 & \texttt{CLICK-E} & 0.509 & 53 & Validation \\
+\midrule
+T30 & \texttt{NAV} & 1.000 & 43 & Navigation \\
+T31 & \texttt{CLICK $\times$ 5} & 0.791 & 134 & Navigation \\
+T32 & \texttt{CLICK $\times$ 4} & 0.755 & 163 & Navigation \\
+T33 & \texttt{CLICK $\times$ 3} & 0.704 & 206 & Navigation \\
+T34 & \texttt{CLICK $\rightarrow$ TYPE $\rightarrow$ CLICK} & 0.585 & 53 & Navigation \\
+T35 & \texttt{CLICK $\rightarrow$ TYPE} & 0.578 & 83 & Navigation \\
+T36 & \texttt{CLICK $\rightarrow$ TYPE $\times$ 2} & 0.565 & 62 & Navigation \\
+T37 & \texttt{CLICK $\times$ 2} & 0.559 & 374 & Navigation \\
+T38 & \texttt{CLICK $\rightarrow$ TYPE $\times$ 4} & 0.553 & 38 & Navigation \\
+T39 & \texttt{CLICK $\rightarrow$ TYPE $\times$ 3} & 0.519 & 52 & Navigation \\
+\midrule
+T40 & \texttt{CLICK $\rightarrow$ STOP} & 0.735 & 49 & Context \\
+T41 & \texttt{TYPE $\times$ 5} & 0.673 & 303 & Context \\
+T42 & \texttt{TYPE $\times$ 4} & 0.637 & 339 & Context \\
+T43 & \texttt{STOP} & 0.636 & 99 & Context \\
+T44 & \texttt{TYPE $\times$ 3} & 0.614 & 370 & Context \\
+T45 & \texttt{TYPE $\times$ 2} & 0.601 & 406 & Context \\
+T46 & \texttt{TYPE $\rightarrow$ STOP} & 0.545 & 44 & Context \\
+T47 & \texttt{TYPE} & 0.524 & 513 & Context \\
+\end{longtable}
+}
+
+\appsec{BrowserGym Action Reference}\label{app:browsergym_actions}
+
+This appendix summarizes the BrowserGym action vocabulary used by the ReAct agent in the trace collection described in Section~\ref{sec:setup:agent}. At each step, the agent produces an action in this syntax, which the environment parses and dispatches to the browser. Actions that fail to parse are recorded with action type \texttt{UNKNOWN} in the trace and contribute to the recovery failure category in the mined taxonomy.
+
+\begin{table}[!ht]
+\centering
+\caption{BrowserGym Actions Used by the Agent}
+\label{tab:browsergym_actions}
+\small
+\begin{tabular}{lll}
+\toprule
+Action & Example & Description \\
+\midrule
+\texttt{click}            & \texttt{click("42")}                      & Click element identified by bid \\
+\texttt{fill}             & \texttt{fill("17", "search query")}       & Type text into a form field \\
+\texttt{select\_option}   & \texttt{select\_option("21", "Option A")} & Select an option from a dropdown \\
+\texttt{hover}            & \texttt{hover("55")}                      & Hover over an element \\
+\texttt{goto}             & \texttt{goto("http://...")}               & Navigate to a URL \\
+\texttt{go\_back}         & \texttt{go\_back()}                       & Browser back navigation \\
+\texttt{go\_forward}      & \texttt{go\_forward()}                    & Browser forward navigation \\
+\texttt{scroll}           & \texttt{scroll(0, 500)}                   & Scroll the viewport \\
+\texttt{wait}             & \texttt{wait(1000)}                       & Pause for the given milliseconds \\
+\texttt{send\_msg\_to\_user} & \texttt{send\_msg\_to\_user("Done")}   & Submit a final answer (recorded as \texttt{STOP}) \\
+\texttt{press}            & \texttt{press("17", "Enter")}             & Send a keyboard event to an element \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\footnotesize The first argument to element-targeted actions is a browser element ID (bid) from BrowserGym's accessibility tree representation. The agent receives this tree as part of the observation at each step and uses the bids to refer to interactive elements. Actions that cannot be parsed into this vocabulary are recorded with action type \texttt{UNKNOWN} and selector type \texttt{NONE}, producing the \texttt{UNKNOWN\_NONE\_SUCCESS} symbol that is central to the recovery failure category discussed in Section~\ref{sec:method:taxonomy}.
+\end{table}
